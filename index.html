@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>US Article & CV — America Style CV Aur Article Likhna Seekhein</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Arial,sans-serif;background:#f3f5fb;color:#172033;line-height:1.6}
+header{background:#fff;padding:14px 5%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;box-shadow:0 2px 12px #0001;z-index:9}
+.logo{font-size:23px;font-weight:900;color:#173a8a}.logo span{color:#c0392b}nav a{margin-left:16px;color:#333;text-decoration:none;font-weight:700}
+.hero{background:linear-gradient(120deg,#12275e,#1f5fa8 60%,#7a1f2b);color:#fff;padding:64px 5%;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.15}.hero p{margin:16px 0;font-size:18px}.hero img{width:100%;height:320px;object-fit:cover;border-radius:18px}
+.btn{background:#e33b4e;color:#fff;border:0;padding:13px 22px;border-radius:10px;font-weight:800;cursor:pointer;display:inline-block;text-decoration:none;margin:4px 4px 4px 0}
+.btn.blue{background:#173a8a}.btn.light{background:#fff;color:#173a8a}.btn.grey{background:#5b6b82}
+section{padding:52px 5%}.wrap{max-width:1150px;margin:auto}h2{font-size:32px;color:#173a8a;text-align:center}h3{color:#173a8a}
+.sub{text-align:center;color:#5b6b82;margin:8px 0 28px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 5px 18px #0001}.card img{width:100%;height:165px;object-fit:cover}.card div{padding:16px}.card p{color:#526078;font-size:14px}
+.box{background:#fff;border-radius:16px;padding:22px;box-shadow:0 5px 18px #0001}.warn{background:#fff3cd;border:1px solid #e6c85a;border-radius:12px;padding:14px;margin:16px 0}
+input,select,textarea{width:100%;padding:12px;border:1px solid #c8d0df;border-radius:9px;margin:6px 0 12px;font-family:inherit}
+label{font-weight:700;font-size:14px}.two{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.cv{background:#fff;border:1px solid #dde3ef;border-top:8px solid #173a8a;border-radius:8px;padding:28px;min-height:520px}
+.cv h2{text-align:left;color:#111;font-size:30px}.cv .role{color:#173a8a;font-weight:800;font-size:18px}.cv h4{color:#173a8a;border-bottom:2px solid #e33b4e;padding-bottom:4px;margin:18px 0 8px;text-transform:uppercase;font-size:14px;letter-spacing:1px}
+.cv ul{margin-left:18px}.sample{display:inline-block;background:#c0392b;color:#fff;font-size:11px;padding:2px 8px;border-radius:20px;font-weight:800}
+pre{background:#101c38;color:#dbe7ff;border-radius:12px;padding:18px;white-space:pre-wrap;word-break:break-word;font-family:Consolas,monospace;font-size:14px}
+table{width:100%;border-collapse:collapse;background:#fff}th,td{padding:12px;border-bottom:1px solid #e3e8f2;text-align:left}th{background:#173a8a;color:#fff}
+footer{background:#101c38;color:#dbe7ff;text-align:center;padding:32px 5%}
+@media(max-width:760px){.hero,.two{grid-template-columns:1fr}nav{display:none}.hero img{height:230px}}
+@media print{header,.hero,section:not(#builder),footer,.no-print{display:none!important}body{background:#fff}section{padding:0}.two{grid-template-columns:1fr}.cv{border:0;box-shadow:none}}
+</style></head><body>
+<header><div class="logo">US Article <span>&amp; CV</span></div><nav><a href="#builder">CV Builder</a><a href="#tips">US CV Tips</a><a href="#article">Article</a><a href="#templates">Templates</a></nav></header>
+<div class="hero"><div><h1>US Article &amp; CV — America style CV aur article likhna seekhein</h1><p>US style resume (CV) banayein live preview ke saath, aur article likhne ka sahi structure, topics aur SEO basics Roman Urdu mein seekhein.</p><a class="btn" href="#builder">CV Banana Shuru Karein</a><a class="btn light" href="#article">Article Guide</a></div>
+<img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=900&q=80" alt="Laptop par CV aur article likhna" onerror="this.src='https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=80'"></div>
+
+<section id="builder"><div class="wrap"><h2>Working CV Builder Demo</h2><p class="sub">Left side form bharein, right side CV live banta jayega. Print button se PDF bhi save ho sakta hai (Print → Save as PDF).</p>
+<div class="warn"><b>Sample note:</b> Neeche <span class="sample">SAMPLE</span> data pehle se bhara hai — apna naam likh kar badal dein. Data sirf isi browser mein rehta hai (localStorage), kahin upload nahi hota. Public sample mein asal CNIC, passport ya bank details kabhi na likhein — US CV mein in ki zaroorat bhi nahi hoti.</div>
+<div class="two">
+<div class="box no-print"><h3>Apni Details Likhein</h3>
+<label>Full Name</label><input id="fName" value="Ahmed Khan (SAMPLE)">
+<label>Job Title</label><input id="fRole" value="Customer Service Representative">
+<label>Email</label><input id="fEmail" value="ahmed.khan.sample@email.com">
+<label>Phone</label><input id="fPhone" value="+1 (555) 010-2030 (SAMPLE)">
+<label>City, State</label><input id="fCity" value="Houston, TX">
+<label>Professional Summary (2-3 lines)</label><textarea id="fSummary" rows="3">Friendly customer service professional with 3 years of experience helping customers by phone, email, and chat. Known for solving problems quickly and keeping customers happy.</textarea>
+<label>Skills (comma se alag karein)</label><input id="fSkills" value="Customer Support, MS Excel, Data Entry, Communication, Problem Solving, English & Urdu">
+<label>Experience (har line ek point, Enter dabayein)</label><textarea id="fExp" rows="5">Customer Service Representative — ABC Company, Houston (2023–Present)
+Handled 50+ customer calls daily and resolved 95% of issues on first contact
+Trained 4 new team members on company software
+Sales Assistant — XYZ Store, Houston (2021–2023)
+Helped customers choose products and increased repeat sales</textarea>
+<label>Education</label><textarea id="fEdu" rows="2">Bachelor of Commerce (B.Com) — University of Karachi, 2020</textarea>
+<button class="btn blue" onclick="renderCV()">CV Update Karein</button>
+<button class="btn" onclick="window.print()">🖨 Print / PDF Save Karein</button>
+<button class="btn grey" onclick="resetSample()">Sample Wapis Layein</button>
+<p id="saveMsg" style="color:#1e7a3c;font-weight:700"></p></div>
+<div class="cv" id="cvPreview"></div>
+</div></div></section>
+
+<section id="tips" style="background:#e9eefb"><div class="wrap"><h2>US CV Tips — America Mein Resume Kaisa Hota Hai</h2><p class="sub">Ye aam (general) rehnumai hai — har job aur company ki apni requirements hoti hain, apply karne se pehle job post zaroor parhein.</p>
+<div class="grid" id="tipGrid"></div></div></section>
+<section id="article"><div class="wrap"><h2>Article Likhna Seekhein</h2><p class="sub">Article ka sahi structure: Title → Introduction → Body (headings ke saath) → Conclusion.</p>
+<div class="grid" id="artGrid"></div>
+<div class="two" style="margin-top:26px"><div class="box"><h3>Article Outline Generator (Demo)</h3>
+<p style="color:#526078;font-size:14px;margin:8px 0">Apna topic likhein, article ka sample outline (khaka) ban jayega — phir har heading ke neeche apne alfaaz mein likhein.</p>
+<label>Article Topic</label><input id="aTopic" value="How to Start a Small Business in the USA">
+<label>Article Type</label><select id="aType"><option>How-To Guide</option><option>List Article (Top 10)</option><option>Review Article</option><option>News / Information</option></select>
+<label>Words (approx)</label><select id="aWords"><option>500</option><option selected>1000</option><option>1500</option><option>2000</option></select>
+<button class="btn blue" onclick="genOutline()">Outline Banaein</button>
+<button class="btn grey" onclick="copyOutline()">Outline Copy Karein</button>
+<p id="copyMsg" style="color:#1e7a3c;font-weight:700"></p></div>
+<pre id="outlineBox">Outline yahan ayega — topic likh kar "Outline Banaein" dabayein.</pre></div>
+<div class="box" style="margin-top:26px"><h3>SEO Basics — Google Par Article Upar Kaise Aye</h3>
+<ul style="margin:10px 0 0 18px"><li><b>Keyword:</b> log jo lafz Google par search karte hain, wo title aur pehle paragraph mein naturally likhein.</li>
+<li><b>Headings:</b> H1 title, phir H2/H3 sub-headings — parhne wale aur Google dono ke liye asan.</li>
+<li><b>Original content:</b> copy-paste article rank nahi karta, apne alfaaz mein likhein.</li>
+<li><b>Short paragraphs:</b> 2-3 lines ke paragraph, bullet points, asan English.</li>
+<li><b>Meta description:</b> 150 characters ki short summary jo search result mein dikhe.</li>
+<li><b>Images:</b> relevant photo lagayein aur alt text likhein.</li></ul></div>
+</div></section>
+
+<section id="templates" style="background:#e9eefb"><div class="wrap"><h2>CV Templates — Kis Job Ke Liye Kya</h2><p class="sub">Template choose karne ki rehnumai — upar wala builder aam (general) US style mein hai.</p>
+<table><tr><th>Template</th><th>Kis Ke Liye</th><th>Khaas Baat</th></tr>
+<tr><td><b>Simple One-Page</b></td><td>Retail, warehouse, customer service</td><td>Ek page, saaf headings, contact upar</td></tr>
+<tr><td><b>Professional</b></td><td>Office, admin, accounts</td><td>Summary + skills + experience bullets</td></tr>
+<tr><td><b>Technical / IT</b></td><td>Developer, IT support</td><td>Technical skills alag section, projects</td></tr>
+<tr><td><b>Healthcare</b></td><td>Nurse aide, medical assistant</td><td>Certifications aur license section</td></tr>
+<tr><td><b>Student / Fresher</b></td><td>Pehli job, internship</td><td>Education aur skills pehle, experience kam ho to volunteer kaam</td></tr></table>
+<div class="warn"><b>Note:</b> Ye website sirf seekhne ke liye sample/guide hai. CV mein hamesha sach likhein — jhooti degree ya experience likhne se job ja sakti hai. Har company ki requirements alag hoti hain, job post ki hidayat par amal karein.</div>
+</div></section>
+<footer><p><b>US Article &amp; CV</b> — America style CV aur article likhna seekhein.</p><p>Sample/guide website — data sirf aap ke browser mein rehta hai, asal personal details public sample mein na likhein.</p></footer>
+<script>
+const tips=[
+["One Page Rule","photo-1455390582262-044cdead277a","Zyada tar US jobs ke liye CV (resume) ek page ka hota hai. Sirf wohi likhein jo job se related ho."],
+["Photo / CNIC Nahi","photo-1554224155-6726b3ff858f","US resume mein aam tor par photo, CNIC, date of birth ya marital status nahi likhte — sirf naam, email, phone, city/state."],
+["Action Verbs","photo-1486312338219-ce68d2c6f44d","Har point mazboot lafz se shuru karein: Managed, Increased, Trained, Resolved, Delivered."],
+["Numbers Mein Result","photo-1551288049-bebda4e38f71","Result numbers mein likhein: '50+ calls daily', 'sales 20% barhayi' — ye zyada asar karta hai."],
+["ATS Keywords","photo-1499951360447-b19be8fe80f5","Bari companies software (ATS) se CV scan karti hain. Job post ke important alfaaz CV mein naturally shamil karein."],
+["Saaf Format","photo-1504711434969-e33886168f5c","Simple font, saaf headings, PDF format mein bhejein taake design kharab na ho."]];
+const arts=[
+["Title (Heading)","photo-1455390582262-044cdead277a","Title saaf aur dilchasp ho, keyword shamil ho. Misal: '10 Easy Ways to Save Money in the USA'."],
+["Introduction","photo-1486312338219-ce68d2c6f44d","Pehle 3-4 lines mein reader ko batayein article mein kya milega — masla aur hal ki jhalak."],
+["Body / Headings","photo-1499750310107-5fef28a66643","Har bara point alag heading ke neeche, short paragraphs aur bullet points ke saath."],
+["Conclusion","photo-1457369804613-52c61a468e7d","Aakhir mein khulasa aur reader ke liye agla step (call to action) likhein."]];
+function card(a){return `<div class="card"><img src="https://images.unsplash.com/${a[1]}?auto=format&fit=crop&w=700&q=80" onerror="this.src='https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=700&q=80'"><div><h3>${a[0]}</h3><p>${a[2]}</p></div></div>`}
+document.getElementById('tipGrid').innerHTML=tips.map(card).join('');
+document.getElementById('artGrid').innerHTML=arts.map(card).join('');
+const F=['fName','fRole','fEmail','fPhone','fCity','fSummary','fSkills','fExp','fEdu'];
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function renderCV(){
+ const v={};F.forEach(id=>v[id]=document.getElementById(id).value.trim());
+ localStorage.setItem('usArticleCvV1',JSON.stringify(v));
+ const skills=v.fSkills.split(',').map(s=>s.trim()).filter(Boolean);
+ const exp=v.fExp.split('\n').map(s=>s.trim()).filter(Boolean);
+ document.getElementById('cvPreview').innerHTML=`<h2>${esc(v.fName)||'Your Name'}</h2><div class="role">${esc(v.fRole)}</div><p>${esc(v.fCity)} | ${esc(v.fEmail)} | ${esc(v.fPhone)}</p><h4>Professional Summary</h4><p>${esc(v.fSummary)}</p><h4>Skills</h4><ul>${skills.map(s=>`<li>${esc(s)}</li>`).join('')}</ul><h4>Work Experience</h4><ul>${exp.map(s=>`<li>${esc(s)}</li>`).join('')}</ul><h4>Education</h4><p>${esc(v.fEdu).replace(/\n/g,'<br>')}</p>`;
+ document.getElementById('saveMsg').textContent='✓ CV update ho gaya (sirf isi browser mein save hai).';
+}
+function resetSample(){localStorage.removeItem('usArticleCvV1');location.reload()}
+try{const saved=JSON.parse(localStorage.getItem('usArticleCvV1'));if(saved)F.forEach(id=>{if(saved[id])document.getElementById(id).value=saved[id]})}catch(e){}
+F.forEach(id=>document.getElementById(id).addEventListener('input',renderCV));
+renderCV();
+function genOutline(){
+ const t=document.getElementById('aTopic').value.trim()||'Your Topic';
+ const type=document.getElementById('aType').value, w=document.getElementById('aWords').value;
+ let heads=[];
+ if(type.includes('List'))heads=['Point 1 — sab se aham','Point 2','Point 3','Point 4','Point 5 — aakhri mashwara'];
+ else if(type.includes('Review'))heads=['Ye kya hai? (Overview)','Achaiyan (Pros)','Kamzoriyan (Cons)','Price aur value','Kis ke liye best hai?'];
+ else if(type.includes('News'))heads=['Kya hua? (Main khabar)','Kab aur kahan?','Kis par asar parega?','Experts kya kehte hain?','Aage kya hoga?'];
+ else heads=['Shuruaat se pehle kya chahiye','Step 1 — pehla qadam','Step 2 — darmiyani kaam','Step 3 — aakhri marhala','Aam ghaltiyan jin se bachein'];
+ document.getElementById('outlineBox').textContent=`ARTICLE OUTLINE (SAMPLE)\nType: ${type} | Target: ~${w} words\n\nTITLE (H1): ${t}\n\nINTRODUCTION (~${Math.round(w*0.1)} words)\n- Reader ka masla / sawal\n- Is article mein kya milega\n\nBODY\n`+heads.map((h,i)=>`H2 ${i+1}: ${h}\n- 2-3 short paragraphs, misal ke saath`).join('\n\n')+`\n\nCONCLUSION (~${Math.round(w*0.1)} words)\n- Khulasa 3-4 lines\n- Reader ke liye agla step (call to action)\n\nSEO: keyword title + intro mein, meta description 150 characters.`;
+ document.getElementById('copyMsg').textContent='';
+}
+function copyOutline(){const txt=document.getElementById('outlineBox').textContent;navigator.clipboard&&navigator.clipboard.writeText(txt);document.getElementById('copyMsg').textContent='✓ Outline copy ho gaya.'}
+</script></body></html>
